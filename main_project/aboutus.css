@@ -1,0 +1,111 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9f9f9;
+  margin: 0px;
+  padding: 0px;
+}
+/* navbar1 */
+#navbarSupportedContent marquee {
+  font-size: 20px;
+  font-family: "Timmana", sans-serif;
+  color: white;
+}
+/* navbar2 */
+.nav-link:link {
+  color: white;
+  font-size: 20px;
+}
+/* navbar2 */
+button {
+  background-color: black;
+  border: 2px solid rgb(99, 100, 99);
+  border-radius: 20px;
+  height: 50px;
+  width: 110px;
+}
+.nav-link:hover {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+}
+
+/* hero section */
+.hero {
+  background: url("/main_project/assets/images/IMG_5232.JPG");
+  background-size: cover;
+  color: white;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  text-shadow: 2px 2px 8px #000;
+}
+
+.hero h1 {
+    margin-top: 200px;
+  font-size: 70px;
+  font-weight: bold;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.team-img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card {
+  transition:  0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* footer */
+#footercont {
+  height: 460px;
+  width: 100%;
+  margin-top: 120px;
+  padding: 20px 90px 50px 100px;
+}
+#footercontainer {
+  text-align: left;
+  margin-left: 80px;
+  width: 100%;
+}
+#footer {
+  color: white;
+  margin-top: 30px;
+}
+#footer p {
+  text-align: justify;
+}
+#footersupport a {
+  text-decoration: none;
+  color: white;
+  margin-top: 20px;
+}
+#icon i {
+  font-size: 16px;
+}
+#icon a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+}
+#footerimg img {
+  border: 2px solid rgb(60, 60, 60);
+  margin-right: 10px;
+}
+#footerimg img:hover {
+  height: 62px;
+  width: 152px;
+  box-shadow: -4px 1px 6px rgb(76, 75, 75);
+}

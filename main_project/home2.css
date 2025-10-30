@@ -1,0 +1,82 @@
+/* navbar1 */
+#navbarSupportedContent marquee{
+  font-size: 20px;
+  font-family: "Timmana", sans-serif;
+  color: white;
+}
+/*login container */
+#btn{
+  height: 350px; 
+  width:350px;
+  margin-left:200px;
+  margin-top:150px;
+  background-color: rgb(90, 90, 90);
+  display: inline-block;
+  border-radius:20px;
+  padding: 30px;
+}
+#btn button{
+  border-radius: 10px;
+  height: 50px;
+  width: 250px;
+  margin-bottom: 20px;
+  box-shadow: 2px 2px 2px rgb(238, 238, 238);
+  background-color: black;
+  color: white;
+}
+#btn button:hover{
+  border-radius: 10px;
+  height: 50px;
+  width: 250px;
+  margin-bottom: 20px;
+  box-shadow: 2px 2px 4px rgb(147, 147, 147);
+  background-color: black;
+  color: white;
+}
+#loginsymb{
+  margin-left: 10px;
+  font-size: 20px;
+}
+/* footer */
+#footercont {
+  height: 460px;
+  width: 100%;
+  margin-top: 0px;
+  padding: 20px 90px 50px 100px;
+}
+#footercontainer {
+  text-align: left;
+  margin-left: 80px;
+  width: 100%;
+  background-color: black;
+}
+#footer {
+  color: white;
+  margin-top: 30px;
+}
+#footer p {
+  text-align: justify;
+}
+#footersupport a {
+  text-decoration: none;
+  color: white;
+  margin-top: 20px;
+}
+#icon i {
+  font-size: 16px;
+}
+#icon a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+}
+#footerimg img{
+  border: 2px solid rgb(60, 60, 60);
+  margin-right: 10px;
+}
+#footerimg img:hover{
+  height: 62px;
+  width: 152px;
+  box-shadow: -4px 1px 6px rgb(76, 75, 75);
+}

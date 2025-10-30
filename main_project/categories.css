@@ -1,0 +1,239 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  background-color: grey;
+}
+/* navbar1 */
+#navbarSupportedContent marquee{
+  font-size: 20px;
+  font-family: "Timmana", sans-serif;
+  color: white;
+}
+/* navbar2 */
+.nav-link:link {
+  color: white;
+  font-size: 20px;
+}
+/* navbar2 */
+button {
+  background-color: black;
+  border: 2px solid green;
+  border-radius: 20px;
+  height: 50px;
+  width: 110px;
+}
+.nav-link:hover {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+}
+/* view all */
+#viewall a{
+ font-size: 30px;
+ color: white;
+ font-weight: bold;
+ margin-left: 85%;
+ word-spacing: 1px;
+ font-family: "Timmana", sans-serif;
+ text-decoration-style: double;
+ text-shadow: 3px 1px 2px black;
+}
+#viewall a:hover{
+  color: black;
+  font-weight: bold;
+  text-shadow: 5px 5px 20px grey;
+}
+/*languages */
+#languagesc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 100px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 50px;
+  font-family: "Timmana", sans-serif;
+}
+#languagesc3 {
+  background-color: rgb(30, 30, 30);
+  border-radius: 40px;
+  height: 152px;
+  margin-left: 10px;
+  padding: 10px;
+  margin-bottom:100px;
+}
+#lang {
+  height: 130px;
+  width: 225px;
+  border: 1px solid white;
+  margin-left: -5px;
+  border-radius: 20px;
+}
+#lang:hover {
+  box-shadow: 1px 1px 7px rgb(253, 253, 253);
+  margin: 1px 0px 0px -10px;
+}
+/* populargenres */
+#populargenresc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 100px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 50px;
+  font-family: "Timmana", sans-serif;
+}
+#populargenresc3 {
+background-color: rgb(30, 30, 30);
+  border-radius: 40px;
+  height: 140px;
+  margin-left: 10px;
+  padding: 10px;
+  margin-bottom:100px;
+}
+#genres {
+  height: 120px;
+  width: 225px;
+  border: 1px solid white;
+  margin-left: -5px;
+  border-radius: 20px;
+}
+#genres:hover {
+  box-shadow: 1px 1px 7px rgb(253, 253, 253);
+  margin: 1px 0px 0px -10px;
+}
+/* studios */
+#studiosc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 100px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 50px;
+  font-family: "Timmana", sans-serif;
+}
+#studiosc3 {
+  background-color: black;
+  border-radius: 60px;
+  height: 170px;
+  margin-left: 10px;
+  padding: 25px;
+  margin-bottom:100px;
+}
+#studio {
+  height: 120px;
+  width: 220px;
+  border: 1px solid white;
+  margin-left: -5px;
+  border-radius: 40px;
+}
+#studio:hover {
+  box-shadow: 1px 1px 7px rgb(253, 253, 253);
+  margin: 1px 0px 0px -10px;
+}
+/*upcoming releases*/
+#upcomingreleasesc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 100px;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 50px;
+  font-family: "Timmana", sans-serif;
+}
+#upcomingreleasesc3 {
+  background-color: black;
+  border-radius: 20px;
+  margin-left: 10px;
+  padding: 20px;
+  margin-bottom: 100px;
+}
+#upcoming {
+  height: 300px;
+  width: 200px;
+  border: 1px solid white;
+  border-radius: 10px;
+  display: block;
+}
+#upcoming:hover {
+  box-shadow: 5px 5px 3px rgb(253, 253, 253);
+  margin: -15px 0px 0px 0px;
+}
+/* popular sports */
+#popularsportsc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 100px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 50px;
+  font-family: "Timmana", sans-serif;
+}
+#popularsportsc3 {
+  background-color: black;
+  border-radius: 60px;
+  height: 170px;
+  margin-left: 10px;
+  padding: 25px;
+  margin-bottom:100px;
+}
+#sports {
+  height: 120px;
+  width: 220px;
+  border: 1px solid white;
+  margin-left: -5px;
+  border-radius: 40px;
+}
+#sports:hover {
+  box-shadow: 1px 1px 7px rgb(253, 253, 253);
+  margin: 1px 0px 0px -10px;
+}
+/* footer */
+#footercont {
+  height: 460px;
+  width: 100%;
+  margin-top: 150px;
+  padding: 20px 90px 50px 100px;
+}
+#footercontainer {
+  text-align: left;
+  margin-left: 80px;
+  width: 100%;
+  background-color: black;
+}
+#footer {
+  color: white;
+  margin-top: 30px;
+}
+#footer p {
+  text-align: justify;
+}
+#footersupport a {
+  text-decoration: none;
+  color: white;
+  margin-top: 20px;
+}
+#icon i {
+  font-size: 16px;
+}
+#icon a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+}
+#footerimg img{
+  border: 2px solid rgb(60, 60, 60);
+  margin-right: 10px;
+}
+#footerimg img:hover{
+  height: 62px;
+  width: 152px;
+  box-shadow: -4px 1px 6px rgb(76, 75, 75);
+}

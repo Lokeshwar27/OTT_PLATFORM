@@ -1,0 +1,163 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  background-color: grey;
+}
+/* navbar1 */
+#navbarSupportedContent marquee{
+  font-size: 20px;
+  font-family: "Timmana", sans-serif;
+  color: white;
+}
+/* navbar2 */
+.nav-link:link {
+  color: white;
+  font-size: 20px;
+}
+/* navbar2 */
+button {
+  background-color: black;
+  border: 2px solid rgb(90, 94, 90);
+  border-radius: 20px;
+  height: 50px;
+  width: 110px;
+}
+.nav-link:hover {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+}
+/* view all */
+#viewall a{
+ font-size: 40px;
+ color: white;
+ font-weight: bold;
+ margin-left: 75%;
+ word-spacing: 1px;
+ font-family: "Timmana", sans-serif;
+ text-decoration-style: double;
+ text-shadow: 3px 1px 2px black;
+}
+#viewall a:hover{
+  color: black;
+  font-weight: bold;
+  font-size: 40px;
+  text-shadow: 3px 1px 2px white;
+}
+/*Watchlist*/
+#Watchlistc1 h1 {
+  color: white;
+  font-weight: bold;
+  text-shadow: 3px 1px 2px rgb(94, 2, 2);
+  margin-top: 70px;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  text-indent: 25px;
+  font-size: 70px;
+  font-family: "Timmana", sans-serif;
+}
+#watchlistc2{
+  background-color: black;
+  border-radius: 30px;
+  width: 90%;
+  margin-top: 30px;
+  margin-bottom: 100px;
+}
+#watchlistc3{
+  padding: 30px 20px 20px 10px;
+}
+#watchlist {
+  height: 300px;
+  width: 200px;
+  border: 1px solid white;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  display: block;
+}
+/* Wrapper that holds image and text */
+.watchlist-wrapper {
+  position: relative;
+  width: 200px;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 3px solid rgb(16, 16, 16);
+  margin-bottom: 20px;
+}
+.watchlist-wrapper:hover{
+  margin: -10px 0px 0px 0px;
+  box-shadow: 4px 4px 5px rgb(253, 253, 253);
+}
+
+/* Text hidden by default */
+.hover-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 50%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.0);
+  color: rgb(255, 251, 251);
+  text-shadow: 4px 0px 9px rgb(24, 24, 24);
+  margin-top:150px;
+  opacity: 0;
+  text-align: start;
+  padding: 11px;
+}
+.hover-text i{
+  position: absolute;
+  margin-left: 130px;
+  margin-top: -70px;
+  font-size: 50px;
+  color: rgb(255, 255, 255);
+}
+
+/* Show on hover */
+.watchlist-wrapper:hover .hover-text {
+  opacity: 1;
+  
+}
+/* footer */
+#footercont {
+  height: 460px;
+  width: 100%;
+  margin-top: -30px;
+  padding: 20px 90px 50px 100px;
+}
+#footercontainer {
+  text-align: left;
+  margin-left: 80px;
+  width: 100%;
+  background-color: black;
+}
+#footer {
+  color: white;
+  margin-top: 30px;
+}
+#footer p {
+  text-align: justify;
+}
+#footersupport a {
+  text-decoration: none;
+  color: white;
+  margin-top: 20px;
+}
+#icon i {
+  font-size: 16px;
+}
+#icon a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+}
+#footerimg img{
+  border: 2px solid rgb(60, 60, 60);
+  margin-right: 10px;
+}
+#footerimg img:hover{
+  height: 62px;
+  width: 152px;
+  box-shadow: -4px 1px 6px rgb(76, 75, 75);
+}

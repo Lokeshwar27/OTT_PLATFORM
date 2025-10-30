@@ -1,0 +1,63 @@
+#loginbackground img{
+    height: auto;
+    width: 100%;
+    overflow-x: hidden;
+    background-attachment: local;
+    position: static;
+
+}
+#returntag{
+    position: absolute; 
+    font-size:30px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+#containerform{
+    margin-top:200px;
+    margin-left: 200px;
+}
+/* footer */
+#footercont {
+  height: 460px;
+  width: 100%;
+  margin-top: 0px;
+  padding: 20px 90px 50px 100px;
+}
+#footercontainer {
+  text-align: left;
+  margin-left: 80px;
+  width: 100%;
+  background-color: black;
+}
+#footer {
+  color: white;
+  margin-top: 30px;
+}
+#footer p {
+  text-align: justify;
+}
+#footersupport a {
+  text-decoration: none;
+  color: white;
+  margin-top: 20px;
+}
+#icon i {
+  font-size: 16px;
+}
+#icon a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+}
+#footerimg img{
+  border: 2px solid rgb(60, 60, 60);
+  margin-right: 10px;
+}
+#footerimg img:hover{
+  height: 62px;
+  width: 152px;
+  box-shadow: -4px 1px 6px rgb(76, 75, 75);
+}
